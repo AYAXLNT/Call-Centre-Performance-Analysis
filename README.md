@@ -1,5 +1,7 @@
 # Call Centre Performance Analysis
 
+![Dashboard](dashboard.png)
+
 ## Project Overview
 
 This project analyses call centre performance using Microsoft Excel. It focuses on operational efficiency, agent performance, customer satisfaction and call resolution.
@@ -14,7 +16,7 @@ The project uses a fictional dataset of 1,000 call records to demonstrate practi
 - Compare Customer Service and Collections departments.
 - Compare inbound and outbound call volumes.
 - Assess average customer satisfaction ratings.
-- Present key findings through an interactive Excel dashboard.
+- Present key findings through an Excel dashboard.
 
 ## Tools & Technologies
 
@@ -97,17 +99,9 @@ It also displays four headline KPIs for quick performance monitoring.
 
 ```text
 Call-Centre-Performance-Analysis/
-│
-├── Data/
-│   └── Call_Centre_Raw_Data.xlsx
-│
-├── Analysis/
-│
-├── Dashboard/
-│
-├── Screenshots/
-│
-└── Documentation/
+├── README.md
+├── dashboard.png
+└── Call_Centre_Raw_Data.xlsx
 ```
 
 ## Purpose
